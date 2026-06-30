@@ -41,3 +41,9 @@ Yeni başlayan bir projenin setup'ını yapmak ve login sayfasını hazırlamak 
 - İpucu: Zaman kazanmak için sprint 7 gün 3 gün projesinin form sayfasını kullanabilirsin.
 
 **Bitince github adresini örnek formattaki gibi index.js dosyasına yazmayı unutma.**
+
+## Önemli Notlar
+
+- Proje dizinindeki `user.json` dosyasını bulun ve `user_id` alanını NextGen proje ekranında görünen kendi `user_id` değeriniz ile güncelleyin.
+- Geliştirme sırasında testleri izlemek için `npm test` komutunu kullanın.
+- Testleri çalıştırıp skoru NextGen'e kaydetmek için `npm run sendresults` komutunu kullanın.
